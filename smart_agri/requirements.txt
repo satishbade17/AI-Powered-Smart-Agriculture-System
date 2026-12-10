@@ -1,0 +1,13 @@
+streamlit>=1.35
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+requests
+statsmodels
+reportlab
+Pillow
+matplotlib
+tensorflow-cpu>=2.15   # only needed for disease detection (training + inference)
+anthropic              # only needed for the GenAI assistant

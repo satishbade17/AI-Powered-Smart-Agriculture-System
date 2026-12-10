@@ -1,0 +1,5 @@
+model,cv_acc,test_acc,macro_f1
+RandomForest,0.9444,0.955,0.955
+GradientBoosting,0.9219,0.96,0.96
+SVM,0.9556,0.9675,0.9674
+KNN,0.9394,0.955,0.9551
